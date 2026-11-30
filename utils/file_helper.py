@@ -35,3 +35,19 @@ def save_text_file(content: str) -> bool:
         messagebox.showerror("Lỗi lưu file", f"Không thể lưu file:\n{e}")
         return False
 
+
+def copy_to_clipboard(widget, content: str) -> bool:
+    """Sao chép chuỗi nội dung vào clipboard thông qua widget Tkinter."""
+    if not content:
+        messagebox.showwarning("Cảnh báo", "Không có nội dung để sao chép.")
+        return False
+    try:
+        widget.clipboard_clear()
+        widget.clipboard_append(content)
+        widget.update()
+        return True
+    except Exception as e:
+        messagebox.showerror("Lỗi sao chép", f"Không thể sao chép vào clipboard:\n{e}")
+        return False
+
+
