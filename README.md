@@ -10,9 +10,9 @@
 
 | STT | Họ và Tên | MSSV | Nhiệm vụ phụ trách | File đảm nhận |
 | :-: | :--- | :---: | :--- | :--- |
-| 1 | **Thành viên 1** | `MSSV_1` | Câu 1: Giải thuật **PlayFair** & Khung giao diện chính | `playfair_algo.py`, `playfair_tab.py`, `main.py` |
-| 2 | **Thành viên 2** | `MSSV_2` | Câu 2: Giải thuật **RSA** (Tạo khóa, Mã hóa, Giải mã) | `rsa_algo.py`, `rsa_tab.py` |
-| 3 | **Thành viên 3** | `MSSV_3` | Câu 3: Giải thuật **DES & AES** & Đóng gói báo cáo | `des_aes_algo.py`, `des_aes_tab.py`, `file_helper.py` |
+| 1 | **Huỳnh Hoàng Tứ Văn** | `24521977` | Câu 1: Giải thuật **PlayFair** & Khung giao diện chính | `playfair_algo.py`, `playfair_tab.py`, `main.py` |
+| 2 | **Lê Nguyễn Phương Vy** | `24522056` | Câu 2: Giải thuật **RSA** (Tạo khóa, Mã hóa, Giải mã) | `rsa_algo.py`, `rsa_tab.py` |
+| 3 | **Đặng Huyền Trân** | `24521810` | Câu 3: Giải thuật **DES & AES** & Đóng gói báo cáo | `des_aes_algo.py`, `des_aes_tab.py`, `file_helper.py` |
 
 ---
 
